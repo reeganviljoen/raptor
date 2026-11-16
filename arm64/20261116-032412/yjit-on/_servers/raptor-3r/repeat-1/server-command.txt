@@ -1,0 +1,1 @@
+/opt/hostedtoolcache/Ruby/4.0.9/arm64/bin/ruby --yjit /home/runner/work/raptor/raptor/bin/raptor -q -b tcp://127.0.0.1:41613 -w 3 /tmp/raptor-simulation20261116-2357-g0y6j0/config.ru
