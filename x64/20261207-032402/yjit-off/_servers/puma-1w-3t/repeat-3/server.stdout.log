@@ -1,0 +1,19 @@
+[35032] Puma starting in cluster mode...
+[35032] * Puma version: 8.0.2 ("Into the Arena")
+[35032] * Ruby version: ruby 4.0.10 (2026-11-19 revision a704b7cd95) +PRISM [x86_64-linux]
+[35032] *  Min threads: 3
+[35032] *  Max threads: 3
+[35032] *  Environment: production
+[35032] *   Master PID: 35032
+[35032] *      Workers: 1
+[35032] *     Restarts: (✔) hot (✔) phased (✖) refork
+[35032] * Listening on http://127.0.0.1:38481
+[35032] Use Ctrl-C to stop
+[35032] ! WARNING: Detected running cluster mode with 1 worker.
+[35032] ! Running Puma in cluster mode with a single worker is often a misconfiguration.
+[35032] ! Consider running Puma in single-mode (workers = 0) in order to reduce memory overhead.
+[35032] ! Set the `silence_single_worker_warning` option to silence this warning message.
+[35032] - Worker 0 (PID: 35034) booted in 0.01s, phase: 0
+[35032] === puma shutdown: 2026-12-07 04:37:37 +0000 ===
+[35032] - Goodbye!
+[35032] - Gracefully shutting down workers...
